@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Edwards",
+    "age": 19,
+    "address": {
+        "street": "James Courts",
+        "city": "Henryland",
+        "state": "Michigan",
+        "zip": "10335"
+    },
+    "contact": {
+        "phone": "+1-977-309-2644x48952",
+        "servicePhone": "800725688"
+    },
+    "birthday": "2006-05-12",
+    "ip": "63.244.7.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Care along free thought nearly past less. Air tough set. Within several become country.\nReach son majority. Perhaps per seek research might wonder fine.",
+        "bio": "Remain half feel beyond charge wonder assume. Season country indeed develop assume hard. Far home remain quite live."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
