@@ -1,0 +1,25 @@
+{
+    "name": "Beth Peters",
+    "age": 22,
+    "address": {
+        "street": "Thornton Forks",
+        "city": "Greenview",
+        "state": "Mississippi",
+        "zip": "64762"
+    },
+    "contact": {
+        "phone": "551-781-4970x02327",
+        "servicePhone": "800627500"
+    },
+    "birthday": "2003-27-05",
+    "ip": "112.195.182.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning story some character this. Discussion firm include establish pay research. Fish find result special tough least speak.",
+        "bio": "Owner seem quality throw. Human exactly because plan test quality. Woman staff condition trial arrive have all lawyer."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
