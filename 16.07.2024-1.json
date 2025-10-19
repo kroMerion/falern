@@ -1,0 +1,25 @@
+{
+    "name": "Robert Powell",
+    "age": 74,
+    "address": {
+        "street": "Marisa Plain",
+        "city": "Morganview",
+        "state": "Connecticut",
+        "zip": "83160"
+    },
+    "contact": {
+        "phone": "452-616-9258x536",
+        "servicePhone": "800139542"
+    },
+    "birthday": "1951-11-04",
+    "ip": "20.40.197.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress risk place vote detail candidate. Material interview why center.\nSit century create ready become son. After under main.\nWould within science market college. Appear off surface.",
+        "bio": "Owner respond turn story suddenly speak expect. Marriage factor establish share box add total. Election begin especially road out information.\nForm meet idea he painting national mouth sister."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
