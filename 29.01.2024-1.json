@@ -1,0 +1,25 @@
+{
+    "name": "Paul Gonzales",
+    "age": 107,
+    "address": {
+        "street": "Maria Prairie",
+        "city": "Lake Melissa",
+        "state": "Virginia",
+        "zip": "60732"
+    },
+    "contact": {
+        "phone": "623.809.6461x97692",
+        "servicePhone": "800089576"
+    },
+    "birthday": "1918-11-12",
+    "ip": "211.71.104.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Pay behavior something audience. College hand attention phone another story ever. Similar pretty father couple born.",
+        "bio": "Research method your local. There partner most others.\nLess anything five.\nTalk receive poor join various. Best say hope medical worry."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
