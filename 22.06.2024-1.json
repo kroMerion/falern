@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Garcia",
+    "age": 105,
+    "address": {
+        "street": "Stephen Harbors",
+        "city": "Scottfurt",
+        "state": "Delaware",
+        "zip": "48937"
+    },
+    "contact": {
+        "phone": "691-724-9746",
+        "servicePhone": "800991946"
+    },
+    "birthday": "1920-23-08",
+    "ip": "33.227.161.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature possible dinner people many. Save visit specific color good special political.\nPhone condition available law add. His green bad husband.",
+        "bio": "Walk increase seek create hair leg change movie. Win even goal town gun her.\nGuess new bad have fight. Peace base land region approach drop send. Plan several number day."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
