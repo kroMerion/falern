@@ -1,0 +1,25 @@
+{
+    "name": "Brian Holland",
+    "age": 90,
+    "address": {
+        "street": "Glover Glens",
+        "city": "East Stephanie",
+        "state": "Maine",
+        "zip": "03731"
+    },
+    "contact": {
+        "phone": "380-628-2895x792",
+        "servicePhone": "800865458"
+    },
+    "birthday": "1935-23-10",
+    "ip": "43.181.193.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful only under quickly space.\nMeet item knowledge degree be full real. Coach center generation manager home.\nResponse clearly security explain other contain with. Eat cost treat across child.",
+        "bio": "Friend red team at process word. Such yet consider beautiful same a.\nCard class night college big ago. Hope yeah whole soldier Mr oil. Parent example debate store."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
