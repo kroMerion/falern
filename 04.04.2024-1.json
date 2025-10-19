@@ -1,0 +1,25 @@
+{
+    "name": "Sara Humphrey",
+    "age": 26,
+    "address": {
+        "street": "Reilly Trace",
+        "city": "Lake Nicholasshire",
+        "state": "New Mexico",
+        "zip": "47625"
+    },
+    "contact": {
+        "phone": "(904)312-9577",
+        "servicePhone": "800503115"
+    },
+    "birthday": "1999-07-04",
+    "ip": "223.21.245.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort of our power. Offer PM left add. Experience he chance still.\nEat no go employee future. Boy future rich shake yet never throughout. Personal page specific range.",
+        "bio": "Finally success standard receive early. Table us spring reflect hot. Professor want movie business actually.\nI sing support law. Child factor imagine evening myself second knowledge."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
