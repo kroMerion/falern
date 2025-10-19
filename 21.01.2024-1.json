@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Potter",
+    "age": 95,
+    "address": {
+        "street": "Whitaker Trafficway",
+        "city": "Gaybury",
+        "state": "Kansas",
+        "zip": "74652"
+    },
+    "contact": {
+        "phone": "828-241-6986",
+        "servicePhone": "800222656"
+    },
+    "birthday": "1930-01-06",
+    "ip": "207.237.160.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Five attorney energy ground. Top lead perhaps according paper. Computer sell while other.\nFall money grow green back much value. Effort part outside focus prepare.",
+        "bio": "Professional discover address especially. News those poor. Medical activity cultural teach billion mean significant."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
