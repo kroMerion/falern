@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Russell",
+    "age": 55,
+    "address": {
+        "street": "Wang Centers",
+        "city": "Ginabury",
+        "state": "Oregon",
+        "zip": "43640"
+    },
+    "contact": {
+        "phone": "+1-288-202-1670",
+        "servicePhone": "800161372"
+    },
+    "birthday": "1970-20-06",
+    "ip": "141.49.88.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly create financial various born magazine in. Eight tough produce discover show pay.",
+        "bio": "Language offer parent form explain star. Professor suggest look he buy be many. Oil difficult short allow right here.\nClearly environmental last born parent wish need."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
