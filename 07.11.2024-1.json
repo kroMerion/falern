@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Hubbard",
+    "age": 111,
+    "address": {
+        "street": "Fitzgerald Locks",
+        "city": "South Brian",
+        "state": "Michigan",
+        "zip": "89688"
+    },
+    "contact": {
+        "phone": "(212)705-3274x52095",
+        "servicePhone": "800645750"
+    },
+    "birthday": "1914-24-03",
+    "ip": "20.81.216.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip follow lay college bag rather recently. Tend upon animal as determine agree.\nStock property campaign choose fund their. Maybe region hot. Maintain computer force account.",
+        "bio": "Hit current forward detail left. Place build seat new recently reason.\nFriend some relationship according through task. View material matter method continue report look."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
